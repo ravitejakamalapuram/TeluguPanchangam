@@ -16,14 +16,14 @@ reminded at the right time.
 A reminder that gets no answer is raised again in the next Monday brief until it is done or
 dropped. Nothing is posted publicly in his name.
 
-## Priorities as of 23 Nov 2026
+## Priorities as of 30 Nov 2026
 
-Ranked by how directly each item leads to revenue or installs. Done since 16 Nov: priorities refresh
-(#86) and the Utthana Ekadashi draft. No post is due this week; the next one is Thu 17 Dec.
+Ranked by how directly each item leads to revenue or installs. Done since 23 Nov: priorities refresh
+(#87) and InvTrack#1246 merged. No post is due this week; the next one is Thu 17 Dec.
 
 ### Now (this week)
 
-1. **Confirm what was sent** (by Wed 25 Nov): the Deepavali association newsletter blurb
+1. **Confirm what was sent** (by Wed 2 Dec; overdue from 25 Nov): the Deepavali association newsletter blurb
    (Template 3.1), the Deepavali dates post share, the Dasara week post, the Atla Tadde post and the
    Utthana Ekadashi post. No answer has come since 14 Oct, so all count as unsent until Raviteja says
    otherwise.
@@ -37,10 +37,9 @@ Ranked by how directly each item leads to revenue or installs. Done since 16 Nov
 
 ### Next (this month)
 
-6. **InvTrack:** merge InvTrack#1246 (crash-free users from Play); the earlier trust-fix PRs (#832 to #879) are no longer open.
-7. **Decide TeluguPanchangam#33 (WhatsApp rashi card):** approve or close. The
+6. **Decide TeluguPanchangam#85 (launch clock fields; open since 3 Nov):** merge or close. TeluguPanchangam#33 (WhatsApp rashi card) is no longer open. The
    session-transfer laptop-to-laptop plan (#29) is merged.
-8. **session-transfer QA launch:** run the Show HN, r/QualityAssurance and dev.to drafts in
+7. **session-transfer QA launch:** run the Show HN, r/QualityAssurance and dev.to drafts in
    `docs/GROWTH_PLAN.md`, one channel a week.
 
 ### Later (wave 2)

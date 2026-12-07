@@ -16,18 +16,18 @@ reminded at the right time.
 A reminder that gets no answer is raised again in the next Monday brief until it is done or
 dropped. Nothing is posted publicly in his name.
 
-## Priorities as of 30 Nov 2026
+## Priorities as of 7 Dec 2026
 
-Ranked by how directly each item leads to revenue or installs. Done since 23 Nov: priorities refresh
-(#87) and InvTrack#1246 merged. No post is due this week; the next one is Thu 17 Dec.
+Ranked by how directly each item leads to revenue or installs. Done since 30 Nov: priorities refresh
+(#88). No post is due this week; the next one is Thu 17 Dec (draft the evening of Wed 16 Dec).
 
 ### Now (this week)
 
-1. **Confirm what was sent** (by Wed 2 Dec; overdue from 25 Nov): the Deepavali association newsletter blurb
+1. **Confirm what was sent** (overdue since 25 Nov): the Deepavali association newsletter blurb
    (Template 3.1), the Deepavali dates post share, the Dasara week post, the Atla Tadde post and the
    Utthana Ekadashi post. No answer has come since 14 Oct, so all count as unsent until Raviteja says
    otherwise.
-2. **Check Drik by Fri 11 Dec:** Sankranti 2027 (US 14 Jan, Hyderabad 15 Jan; overdue since
+2. **Check Drik by Fri 11 Dec (this week):** Sankranti 2027 (US 14 Jan, Hyderabad 15 Jan; overdue since
    20 Nov) and Vaikunta Ekadashi in the Bay Area and Seattle (19 Dec date and parana window). The
    17 Dec post depends on the second.
 3. **Paste the cors-enabler listing** from its checklist issue into the Chrome Web Store
@@ -39,7 +39,10 @@ Ranked by how directly each item leads to revenue or installs. Done since 23 Nov
 
 6. **Decide TeluguPanchangam#85 (launch clock fields; open since 3 Nov):** merge or close. TeluguPanchangam#33 (WhatsApp rashi card) is no longer open. The
    session-transfer laptop-to-laptop plan (#29) is merged.
-7. **session-transfer QA launch:** run the Show HN, r/QualityAssurance and dev.to drafts in
+7. **session-transfer PRs waiting on a merge:** #54 (turn on live transfer by pointing SIGNAL_URL at the
+   deployed Worker; open since 10 Nov) and #58 (retry the flaky live-transfer e2e test once). Both are
+   clean and not reviewed by Raviteja yet.
+8. **session-transfer QA launch:** run the Show HN, r/QualityAssurance and dev.to drafts in
    `docs/GROWTH_PLAN.md`, one channel a week.
 
 ### Later (wave 2)
